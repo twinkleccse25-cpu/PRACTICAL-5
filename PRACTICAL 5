@@ -1,0 +1,60 @@
+
+<html>
+<head>
+<title> My Resume</title>
+</head>
+<body>
+<img src="C:\Users\CClab\Downloads\tw.jpg" width = "150" height = "150">
+<h1> Twinkle Chaudhary </h1>
+<p> Sotware Developer | VISA <p>
+<p>
+   Email: <a href="mailto:your.email@example.com">twinkle.email@example.com</a> |
+    Phone: <a href="tel:+1234567890">+1234567890</a> </p>
+<hr>
+<h2> Career Objectives </h2>
+<p>Highly motivated graduate student seeking an entry level position to utlize my skills to achieve team sucess</p>
+<h1>
+<h2>Education</h2>
+                
+                <table border ="1">
+                    <caption>Educational Qualifications</caption>
+                    <thead>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Grade/Marks</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Computer Science And Engineering</td>
+                            <td>SBJIT</td>
+                            <td>1sT</td>
+                            <td>GPA: 9.29</td>
+                        </tr>
+</tbody>
+</table>
+<h2>Work Experience</h2>
+ <h3>SoftwareBuilder, INFOSYS</h3>
+                 
+                    <ul>
+                        <li>Managed projects to deliver high-quality web content.</li>
+                        <li>Implemented robust coding practices to ensure cross-browser compatibility.</li>
+                    </ul>
+ <h2>Skills</h2>
+                
+                <ul>
+                    <li>Technical Skills:HTML5, C, CPP, OOP, Web Developement</li>
+                    <li>Soft Skills: Teamwork, Problem-solving, Communication</li>
+                </ul>
+
+</body>
+</html>
+
+
+
+
+
+
+
